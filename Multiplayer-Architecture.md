@@ -9,4 +9,4 @@
 # Libraries
 
 * [Socket IO](https://socket.io/)
-[* Express](https://expressjs.com/)
+* [Express](https://expressjs.com/)
